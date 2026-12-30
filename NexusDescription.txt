@@ -1,7 +1,7 @@
 [center][size=4]See which mods change the [color=#93c47d]same parts of the game[/color], in what order their Harmony patches run, and [color=#93c47d]what gets in the way of what[/color].[/size]
 [size=4][color=#ffd966]Readable reports for your mod list or your own mod, without reading IL by hand.[/color][/size]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.8. And legacy 1.4.8.[/size][/color]
 
 [img]https://i.ibb.co/xqyLPxTK/Nexus-Description-Logo.jpg[/img][/center]
 
@@ -33,18 +33,9 @@
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Yes.[/color] It patches nothing and only reads. The one exception is the setting "Deep Transpiler Analysis": it [color=#e06666]runs code of other mods again[/color] and is off by default.
 [color=#6fa8dc]   Does it fix conflicts? [/color][color=#e06666]No.[/color] It shows you where to look and what to tell a mod author.
 
-[color=#ffff00][size=4]What's new in v1.5.7.0 (since v2.0.0)[/size][/color]
-[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
-[color=#93c47d]   Mod Configuration Menu is no longer required.[/color]
-[color=#ffd966]   New console commands do the same as the three buttons.[/color]
-[color=#93c47d]   Without Mod Configuration Menu, the settings are in the ModConfiguration.xml file in the mod folder.[/color]
-[color=#ffd966]   The settings and messages are translated into 12 languages. The reports stay in English.[/color]
-[color=#93c47d]   New log file for problems of the scanner itself, off by default.[/color]
-[color=#ffd966]   The launcher now shows the name "Harmony Patch Scanner".[/color]
-[color=#93c47d]   "Exclude Common Lifecycle Methods" now hides all lifecycle methods of the game. Eight were missing.[/color]
-[color=#ffd966]   Reports understand the new way to name arguments in Harmony 2.4.3.[/color]
-[color=#e06666]   Harmony 2.4.3 or newer is now required.[/color]
-[color=#93c47d]   The version number now follows the game version.[/color]
+[color=#ffff00][size=4]What's new in v1.5.8.0 (since v1.5.7.0)[/size][/color]
+[color=#ffd966]   Updated for game version 1.5.8 (War Sails 1.3.8).[/color]
+[color=#93c47d]   Improved the Simplified Chinese translation: it now uses the game's own words.[/color]
 
 [color=#ffff00][size=4]How to use it[/size][/color]
 [color=#6fa8dc]With Mod Configuration Menu[/color]
@@ -128,7 +119,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]HarmonyPatchScanner[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read before every scan. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
+[color=#93c47d]   1.5.8[/color]. For 1.4.8, use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
    Can be added/removed [color=#93c47d]anytime[/color].

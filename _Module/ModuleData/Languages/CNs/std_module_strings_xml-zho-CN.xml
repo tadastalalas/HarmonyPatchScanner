@@ -8,19 +8,19 @@
 		<string id="HPS_D6bfB2c" text="操作" />
 		<string id="HPS_DMaEmF8" text="扫描 Harmony 补丁" />
 		<string id="HPS_HN9LpIA" text="立即扫描" />
-		<string id="HPS_Jb4x0Ux" text="按模组分组列出所有模组的全部 Harmony 补丁，以及每个补丁能做什么。根据运行时所在的位置保存到 Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt，这样每种游戏状态都可以保留一份扫描结果。" />
-		<string id="HPS_5XnFb25" text="查找重复补丁" />
-		<string id="HPS_kqPUlNm" text="查找冲突" />
-		<string id="HPS_RKjs1Tv" text="查找被多个模组修补的方法，显示准确的执行顺序，并说明哪些补丁会互相干扰。保存到 logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt。" />
+		<string id="HPS_Jb4x0Ux" text="按模组分组列出所有模组的全部 Harmony 补丁，以及每个补丁能做什么。依执行时所在的位置保存到 Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt，这样每种游戏状态都可以保留一份扫描结果。" />
+		<string id="HPS_5XnFb25" text="寻找重复补丁" />
+		<string id="HPS_kqPUlNm" text="寻找冲突" />
+		<string id="HPS_RKjs1Tv" text="寻找被多个模组修补的方法，显示准确的执行顺序，并说明哪些补丁会互相干扰。保存到 logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt。" />
 		<string id="HPS_sg1jRNN" text="分析" />
-		<string id="HPS_o6INzNF" text="分析 Prefix 返回值" />
-		<string id="HPS_D45M95O" text="读取每个 bool 类型 Prefix 的 IL，判断它总是返回 true、总是返回 false，还是在运行时决定。只读取，不执行任何代码。" />
+		<string id="HPS_o6INzNF" text="分析 Prefix 回传值" />
+		<string id="HPS_D45M95O" text="读取每个 bool 类型 Prefix 的 IL，判断它总是回传 true、总是回传 false，还是在执行时决定。只读取，不执行任何程序码。" />
 		<string id="HPS_RmMFAHm" text="深度 Transpiler 分析" />
-		<string id="HPS_XKUgZJJ" text="逐步重新应用每个方法的 Transpiler 链，查看每个 Transpiler 真正改变了什么，并找出什么都没改变（找不到锚点）或抛出异常的 Transpiler。这会再次执行模组的 Transpiler 代码；编写良好的 Transpiler 没有副作用，编写不佳的可能会写日志或行为异常。" />
+		<string id="HPS_XKUgZJJ" text="逐步重新应用每个方法的 Transpiler 链，查看每个 Transpiler 真正改变了什么，并找出什么都没改变（找不到锚点）或抛出异常的 Transpiler。这会再次执行模组的 Transpiler 程序码；编写良好的 Transpiler 没有副作用，编写不佳的可能会写日志或行为异常。" />
 		<string id="HPS_ot6FYkS" text="筛选" />
 		<string id="HPS_azZjUPS" text="排除常见生命周期方法" />
-		<string id="HPS_iDZQkJh" text="隐藏 SubModule 生命周期方法（OnSubModuleLoad、OnGameStart、OnApplicationTick 等）上的补丁。各种库会修补每个模组的 SubModule 类中的这些方法，只会让报告变得杂乱。" />
-		<string id="HPS_mvKsZbj" text="排除社区库" />
+		<string id="HPS_iDZQkJh" text="隐藏 SubModule 生命周期方法（OnSubModuleLoad、OnGameStart、OnApplicationTick 等）上的补丁。各种函式库会修补每个模组的 SubModule 类别中的这些方法，只会让报告变得杂乱。" />
+		<string id="HPS_mvKsZbj" text="排除社群函式库" />
 		<string id="HPS_JXJM8tu" text="隐藏来自 Harmony、BetterExceptionWindow、ButterLib、UIExtenderEx 和 Mod Configuration Menu v5 的补丁。如果某个方法也被你的模组修补，它们仍会出现在该方法的执行流程中，以保证显示的顺序真实。" />
 		<string id="HPS_9Nyjzj1" text="模组扫描" />
 		<string id="HPS_dQdls4U" text="选择模组" />
@@ -29,15 +29,15 @@
 		<string id="HPS_AyRKW9v" text="扫描所选模组" />
 		<string id="HPS_Ap5JOIq" text="扫描模组" />
 		<string id="HPS_jumGTOc" text="关于一个模组的全部信息：它的补丁、与其他模组共同修补的方法（会标出它的补丁），以及它自身补丁中的问题。保存到 logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt。" />
-		<string id="HPS_wVTyPrd" text="技术设定" />
-		<string id="HPS_JOLwtrt" text="除错日志" />
-		<string id="HPS_mrsnNWM" text="除错日志（仅限英文）。[ 预设：停用 ]" />
-		<string id="HPS_Tn0hqUH" text="扫描完成：{MODS} 个模组，{PATCHES} 个补丁，{SHARED} 个共享方法（{HIGH} 个高风险）。已保存到 {PATH}" />
+		<string id="HPS_wVTyPrd" text="技术设置" />
+		<string id="HPS_JOLwtrt" text="调试日志" />
+		<string id="HPS_mrsnNWM" text="调试日志（仅限英文）。[ 默认：禁用 ]" />
+		<string id="HPS_Tn0hqUH" text="扫描完成：{MODS} 个模组，{PATCHES} 个补丁，{SHARED} 个共用方法（{HIGH} 个高风险）。已保存到 {PATH}" />
 		<string id="HPS_DTWUfGD" text="扫描失败：{ERROR}" />
-		<string id="HPS_P9LGyAB" text="冲突扫描完成：{TOTAL} 个共享方法 — 高 {HIGH}，中 {MEDIUM}，低 {LOW}。已保存到 {PATH}" />
+		<string id="HPS_P9LGyAB" text="冲突扫描完成：{TOTAL} 个共用方法 — 高 {HIGH}，中 {MEDIUM}，低 {LOW}。已保存到 {PATH}" />
 		<string id="HPS_jh0JsUN" text="冲突扫描失败：{ERROR}" />
-		<string id="HPS_CAEvAjf" text="{MODULE}：{PATCHES} 个补丁，{SHARED} 个共享方法（{HIGH} 个高风险），自身补丁问题 {FINDINGS} 个。已保存到 {PATH}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}：{PATCHES} 个补丁，{SHARED} 个共用方法（{HIGH} 个高风险），自身补丁问题 {FINDINGS} 个。已保存到 {PATH}" />
 		<string id="HPS_f6xsqAh" text="模组扫描失败：{ERROR}" />
-		<string id="HPS_SXX7I8J" text="请先从下拉列表中选择一个模组。" />
+		<string id="HPS_SXX7I8J" text="请先从下拉清单中选择一个模组。" />
 	</strings>
 </base>
