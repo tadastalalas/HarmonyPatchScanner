@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Français" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Scanner de patchs Harmony" />
+		<string id="HPS_D6bfB2c" text="Actions" />
+		<string id="HPS_DMaEmF8" text="Analyser les patchs Harmony" />
+		<string id="HPS_HN9LpIA" text="Analyser" />
+		<string id="HPS_Jb4x0Ux" text="Liste tous les patchs Harmony de tous les mods, regroupés par mod, avec ce que chaque patch peut faire. Enregistré dans Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt selon l'endroit où vous lancez l'analyse, pour garder une analyse par état du jeu." />
+		<string id="HPS_5XnFb25" text="Trouver les patchs en double" />
+		<string id="HPS_kqPUlNm" text="Trouver les conflits" />
+		<string id="HPS_RKjs1Tv" text="Trouve les méthodes modifiées par plusieurs mods, affiche l'ordre d'exécution exact et explique ce qui interfère. Enregistré dans logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt." />
+		<string id="HPS_sg1jRNN" text="Analyse" />
+		<string id="HPS_o6INzNF" text="Analyser les valeurs de retour des prefixes" />
+		<string id="HPS_D45M95O" text="Lit l'IL de chaque prefix bool pour savoir s'il renvoie toujours true, toujours false, ou s'il décide pendant l'exécution. Lecture seule ; rien n'est exécuté." />
+		<string id="HPS_RmMFAHm" text="Analyse approfondie des transpilers" />
+		<string id="HPS_XKUgZJJ" text="Réapplique pas à pas la chaîne de transpilers de chaque méthode pour voir ce que chaque transpiler change vraiment et repérer ceux qui ne changent rien (ancre manquante) ou qui lèvent une erreur. Cela exécute à nouveau le code des transpilers des mods ; ceux qui sont bien écrits n'ont pas d'effet secondaire, les autres peuvent écrire dans un journal ou mal se comporter." />
+		<string id="HPS_ot6FYkS" text="Filtres" />
+		<string id="HPS_azZjUPS" text="Exclure les méthodes courantes du cycle de vie" />
+		<string id="HPS_iDZQkJh" text="Masque les patchs sur les méthodes du cycle de vie de SubModule (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...). Les bibliothèques les modifient dans la classe SubModule de chaque mod, ce qui ne fait que surcharger le rapport." />
+		<string id="HPS_mvKsZbj" text="Exclure les bibliothèques de la communauté" />
+		<string id="HPS_JXJM8tu" text="Masque les patchs de Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx et Mod Configuration Menu v5. Ils apparaissent toujours dans le déroulement d'une méthode lorsque vos mods la modifient aussi, afin que l'ordre affiché reste exact." />
+		<string id="HPS_9Nyjzj1" text="Analyse de module" />
+		<string id="HPS_dQdls4U" text="Choisir un module" />
+		<string id="HPS_vv3jimx" text="Choisissez un module chargé pour n'analyser que ses patchs Harmony." />
+		<string id="HPS_O5NKyNf" text="-- Choisissez un module --" />
+		<string id="HPS_AyRKW9v" text="Analyser le module choisi" />
+		<string id="HPS_Ap5JOIq" text="Analyser le module" />
+		<string id="HPS_jumGTOc" text="Tout sur un mod : ses patchs, les méthodes qu'il partage avec d'autres mods (ses patchs y sont marqués) et les problèmes de ses propres patchs. Enregistré dans logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt." />
+		<string id="HPS_wVTyPrd" text="Paramètres techniques" />
+		<string id="HPS_JOLwtrt" text="Journalisation pour le débogage" />
+		<string id="HPS_mrsnNWM" text="Journalisation pour le débogage (anglais uniquement). [Par défaut : désactivé]" />
+		<string id="HPS_Tn0hqUH" text="Analyse terminée : {MODS} mods, {PATCHES} patchs, {SHARED} méthodes partagées ({HIGH} à haut risque). Enregistré dans {PATH}" />
+		<string id="HPS_DTWUfGD" text="Échec de l'analyse : {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Analyse des conflits terminée : {TOTAL} méthodes partagées — risque élevé : {HIGH}, moyen : {MEDIUM}, faible : {LOW}. Enregistré dans {PATH}" />
+		<string id="HPS_jh0JsUN" text="Échec de l'analyse des conflits : {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE} : {PATCHES} patchs, {SHARED} méthodes partagées ({HIGH} à haut risque), {FINDINGS} remarques sur ses propres patchs. Enregistré dans {PATH}" />
+		<string id="HPS_f6xsqAh" text="Échec de l'analyse du module : {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Veuillez d'abord choisir un module dans la liste." />
+	</strings>
+</base>

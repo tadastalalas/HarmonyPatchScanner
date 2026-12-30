@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Harmony Yama Tarayıcısı" />
+		<string id="HPS_D6bfB2c" text="İşlemler" />
+		<string id="HPS_DMaEmF8" text="Harmony yamalarını tara" />
+		<string id="HPS_HN9LpIA" text="Şimdi tara" />
+		<string id="HPS_Jb4x0Ux" text="Her modun her Harmony yamasını, moda göre gruplanmış olarak ve her yamanın neler yapabildiğiyle birlikte listeler. Nerede çalıştırdığınıza bağlı olarak Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt konumuna kaydedilir, böylece her oyun durumu için bir tarama saklayabilirsiniz." />
+		<string id="HPS_5XnFb25" text="Yinelenen yamaları bul" />
+		<string id="HPS_kqPUlNm" text="Çakışmaları bul" />
+		<string id="HPS_RKjs1Tv" text="Birden fazla mod tarafından yamalanan metotları bulur, kesin çalışma sırasını gösterir ve neyin çakıştığını açıklar. logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt konumuna kaydedilir." />
+		<string id="HPS_sg1jRNN" text="Analiz" />
+		<string id="HPS_o6INzNF" text="Prefix dönüş değerlerini analiz et" />
+		<string id="HPS_D45M95O" text="Her bool prefix'in IL kodunu okuyarak her zaman true mu, her zaman false mu döndürdüğünü yoksa çalışma anında mı karar verdiğini belirler. Yalnızca okur; hiçbir şey çalıştırılmaz." />
+		<string id="HPS_RmMFAHm" text="Derin transpiler analizi" />
+		<string id="HPS_XKUgZJJ" text="Her transpiler'ın gerçekte neyi değiştirdiğini görmek ve hiçbir şeyi değiştirmeyen (dayanak noktası eksik) ya da hata veren transpiler'ları yakalamak için her metodun transpiler zincirini adım adım yeniden uygular. Bu, modların transpiler kodunu tekrar çalıştırır; iyi yazılmış olanların yan etkisi yoktur, kötü yazılmış olanlar günlük yazabilir veya hatalı davranabilir." />
+		<string id="HPS_ot6FYkS" text="Filtreler" />
+		<string id="HPS_azZjUPS" text="Yaygın yaşam döngüsü metotlarını hariç tut" />
+		<string id="HPS_iDZQkJh" text="SubModule yaşam döngüsü metotlarındaki (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...) yamaları gizler. Kütüphaneler bunları her modun SubModule sınıfında yamalar, bu da yalnızca kalabalık yaratır." />
+		<string id="HPS_mvKsZbj" text="Topluluk kütüphanelerini hariç tut" />
+		<string id="HPS_JXJM8tu" text="Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx ve Mod Configuration Menu v5 yamalarını gizler. Aynı metot sizin modlarınız tarafından da yamalanıyorsa, gösterilen sıranın doğru kalması için metodun çalışma akışında yine görünürler." />
+		<string id="HPS_9Nyjzj1" text="Modül tarayıcısı" />
+		<string id="HPS_dQdls4U" text="Modül seç" />
+		<string id="HPS_vv3jimx" text="Yalnızca kendi Harmony yamalarını taramak için yüklü bir mod modülü seçin." />
+		<string id="HPS_O5NKyNf" text="-- Bir modül seçin --" />
+		<string id="HPS_AyRKW9v" text="Seçilen modülü tara" />
+		<string id="HPS_Ap5JOIq" text="Modülü tara" />
+		<string id="HPS_jumGTOc" text="Tek bir mod hakkında her şey: yamaları, diğer modlarla paylaştığı metotlar (kendi yamaları işaretli olarak) ve kendi yamalarındaki sorunlar. logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt konumuna kaydedilir." />
+		<string id="HPS_wVTyPrd" text="Teknik ayarlar" />
+		<string id="HPS_JOLwtrt" text="Hata ayıklama için günlük kaydı" />
+		<string id="HPS_mrsnNWM" text="Hata ayıklama için günlük kaydı (yalnızca İngilizce). [Varsayılan: devre dışı]" />
+		<string id="HPS_Tn0hqUH" text="Tarama tamamlandı: {MODS} mod, {PATCHES} yama, {SHARED} ortak metot ({HIGH} yüksek riskli). Kaydedildi: {PATH}" />
+		<string id="HPS_DTWUfGD" text="Tarama başarısız: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Çakışma taraması tamamlandı: {TOTAL} ortak metot — {HIGH} yüksek, {MEDIUM} orta, {LOW} düşük. Kaydedildi: {PATH}" />
+		<string id="HPS_jh0JsUN" text="Çakışma taraması başarısız: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}: {PATCHES} yama, {SHARED} ortak metot ({HIGH} yüksek riskli), kendi yamalarıyla ilgili {FINDINGS} bulgu. Kaydedildi: {PATH}" />
+		<string id="HPS_f6xsqAh" text="Modül taraması başarısız: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Lütfen önce listeden bir modül seçin." />
+	</strings>
+</base>

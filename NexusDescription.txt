@@ -1,0 +1,158 @@
+[center][size=4]See which mods change the [color=#93c47d]same parts of the game[/color], in what order their Harmony patches run, and [color=#93c47d]what gets in the way of what[/color].[/size]
+[size=4][color=#ffd966]Readable reports for your mod list or your own mod, without reading IL by hand.[/color][/size]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+
+[img]https://i.ibb.co/xqyLPxTK/Nexus-Description-Logo.jpg[/img][/center]
+
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   Most mods change the game with Harmony patches. When two mods patch the same method of the game, nobody tells you.
+
+[color=#e06666]   One mod can switch off the patch of another mod, and there is no error message.[/color]
+[color=#ea9999]   Two mods change the same number, and only the last one counts.[/color]
+[color=#e06666]   A mod looks for code that another mod or a game update has changed, finds nothing, and its feature is silently missing.[/color]
+[color=#ea9999]   To find out which mod it is, you turn mods off one by one.[/color]
+
+[color=#93c47d][size=4]   This mod changes that.[/size][/color]
+
+   It asks Harmony about the patches of [color=#93c47d]every loaded mod[/color] and writes a text file that says, in plain words, [color=#93c47d]which mods meet on which method and what happens there[/color].
+   For example: "#1 (Mod A) can return false; when it does, the original method and prefix #2 (Mod B) are skipped."
+
+[color=#6fa8dc]Who it is for[/color]
+[color=#ffd966]   Mod authors who want to know what their patches collide with, and why.[/color]
+[color=#93c47d]   Players with a big load order who look for the mod that breaks something.[/color]
+[color=#ffd966]   Anyone who wants to see what Harmony really does when the game calls a method.[/color]
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and start a scan.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] The filters are set so that the reports stay short. The settings are only there if you want to change something.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It writes nothing into your save, so you can also remove it anytime.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony, but without other mods there is little to report.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Yes.[/color] It patches nothing and only reads. The one exception is the setting "Deep Transpiler Analysis": it [color=#e06666]runs code of other mods again[/color] and is off by default.
+[color=#6fa8dc]   Does it fix conflicts? [/color][color=#e06666]No.[/color] It shows you where to look and what to tell a mod author.
+
+[color=#ffff00][size=4]What's new in v1.5.7.0 (since v2.0.0)[/size][/color]
+[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+[color=#93c47d]   Mod Configuration Menu is no longer required.[/color]
+[color=#ffd966]   New console commands do the same as the three buttons.[/color]
+[color=#93c47d]   Without Mod Configuration Menu, the settings are in the ModConfiguration.xml file in the mod folder.[/color]
+[color=#ffd966]   The settings and messages are translated into 12 languages. The reports stay in English.[/color]
+[color=#93c47d]   New log file for problems of the scanner itself, off by default.[/color]
+[color=#ffd966]   The launcher now shows the name "Harmony Patch Scanner".[/color]
+[color=#93c47d]   The version number now follows the game version.[/color]
+
+[color=#ffff00][size=4]How to use it[/size][/color]
+[color=#6fa8dc]With Mod Configuration Menu[/color]
+   Open [color=#ffd966]Options > Mod Options > Harmony Patch Scanner[/color] and click one of the three buttons:
+[color=#ffd966]   Find Conflicts[/color] - only methods patched by more than one mod, with order and explanations. [color=#93c47d]Start here.[/color]
+[color=#ffd966]   Scan Module[/color] - everything about the one mod you select in the list above the button. [color=#93c47d]Use this for your own mod.[/color]
+[color=#ffd966]   Scan Now[/color] - every patch of every mod, grouped by mod.
+
+[color=#6fa8dc]With the console[/color]
+   Open the developer console (Alt + ~) and type a command. This also works without Mod Configuration Menu:
+[color=#ffd966]   hps.find_conflicts[/color]
+[color=#ffd966]   hps.scan_module <module id>[/color] - without an id, it lists your mods and their ids
+[color=#ffd966]   hps.scan_all[/color]
+
+[color=#6fa8dc]Where the reports are[/color]
+   In [color=#ffd966]Modules[/color]\[color=#f1c232]HarmonyPatchScanner[/color]\[color=#ffd966]logs[/color], as text files:
+[color=#ffd966]   DuplicateHarmonyPatches.txt[/color] - Find Conflicts
+[color=#ffd966]   ModuleScan_<mod name>.txt[/color] - Scan Module
+[color=#ffd966]   AllHarmonyPatches.txt[/color] - Scan Now
+
+[color=#6fa8dc]Where you scan matters[/color]
+   Some mods add patches only when a [color=#ffd966]campaign[/color] starts or a [color=#ffd966]battle[/color] begins. Scan from the main menu, from a loaded campaign and from inside a battle.
+   Each goes to its own folder ([color=#ffd966]logs\mainmenu[/color], [color=#ffd966]logs\campaign[/color], [color=#ffd966]logs\mission[/color]), so you can keep and compare all three.
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#6fa8dc][size=3]Every problem explained[/size][/color]
+[color=#ffd966]   Every problem gets a severity and one sentence that says what happens. The worst ones come first.[/color]
+[color=#e06666]   HIGH[/color] - something is skipped, overwritten or broken for sure.
+[color=#f6b26b]   MEDIUM[/color] - works only if the current order is the intended one.
+[color=#93c47d]   LOW[/color] - several mods touch the method, nothing found that interferes.
+
+[color=#6fa8dc][size=3]The real order of the patches[/size][/color]
+[color=#ffd966]   Lists every patch of every mod: Prefixes, Postfixes, Transpilers, Finalizers and the Infixes of Harmony 2.4.[/color]
+[color=#93c47d]   Shows the exact order in which they run on each method, taken from Harmony itself (priority, index, HarmonyBefore/HarmonyAfter).[/color]
+[color=#ffd966]   Checks HarmonyBefore/HarmonyAfter hints and says whether Harmony really applies them.[/color]
+
+[color=#6fa8dc][size=3]What each patch can do[/size][/color]
+[color=#ffd966]   Skip the original, change the result, change arguments, swallow exceptions.[/color]
+[color=#93c47d]   When several mods change the same result or argument, the report names the last one, because it has the final say.[/color]
+[color=#ffd966]   When a Prefix can return false, the report lists the Prefixes and Transpilers that are silenced by it.[/color]
+
+[color=#6fa8dc][size=3]Analyze Prefix Return Values[/size][/color]
+[color=#ffd966]   Reads every bool Prefix and marks it as always true, always false or decided at runtime. Nothing is executed.[/color]
+
+[color=#6fa8dc][size=3]Deep Transpiler Analysis[/size][/color]
+[color=#ffd966]   Shows what each Transpiler really changed, and finds Transpilers that change nothing or fail with an error.[/color]
+[color=#e06666]   Off by default, because it runs the Transpiler code of the mods again.[/color]
+
+[color=#6fa8dc][size=3]One mod in detail[/size][/color]
+[color=#ffd966]   Its patches, the methods it shares with other mods, and problems in its own patches.[/color]
+[color=#93c47d]   Also lists its own methods that other mods patch.[/color]
+
+[color=#6fa8dc][size=3]Reports you can read[/size][/color]
+[color=#ffd966]   A summary first, then one block per method with the order of the patches and the problems found.[/color]
+[color=#93c47d]   A short glossary at the end, so you do not need to know Harmony to read it.[/color]
+[color=#ffd966]   When something cannot be known from the code, the report says "can change", not "changes".[/color]
+
+[color=#ffff00][size=4]What it cannot do[/size][/color]
+[color=#e06666]   It does not fix anything[/color] and does not change your load order.
+   A method patched by two mods is [color=#93c47d]not automatically a conflict[/color]. LOW means they get along.
+   It cannot see patches that a mod adds after the moment you scanned. A mod seems to be missing? Scan again from the campaign or from a battle.
+   It cannot see reverse patches, plain reflection or changes made without Harmony.
+   It cannot prove that two mods work together, only whether their patches interfere on the methods they share.
+
+[center][color=#6fa8dc][size=4]Additional languages included (using AI translation)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+[color=#6fa8dc]Analysis[/color]
+[color=#ffd966]   Analyze Prefix Return Values[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Deep Transpiler Analysis[/color] - default [color=#e06666]off[/color]
+
+[color=#6fa8dc]Filters[/color]
+[color=#ffd966]   Exclude Common Lifecycle Methods[/color] - default [color=#6aa84f]on[/color] (hides patches on OnSubModuleLoad, OnGameStart and similar methods)
+[color=#ffd966]   Exclude Community Libraries[/color] - default [color=#6aa84f]on[/color] (hides patches of Harmony, ButterLib, UIExtenderEx, Mod Configuration Menu and Better Exception Window, unless they share a method with your mods)
+
+[color=#6fa8dc]Technical settings[/color]
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
+
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]HarmonyPatchScanner[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read before every scan. If it is deleted or broken, the mod creates a new one with the default values.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+   Can be added/removed [color=#93c47d]anytime[/color].
+   Does [color=#93c47d]not add data[/color] to save game files.
+[color=#93c47d]   No Harmony patches[/color] of its own. It uses Harmony only to read the patches of the other mods.
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] 2.4.2 or newer
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for the scan buttons and for changing the settings in game.
+
+[color=#ffff00][size=4]Installation[/size][/color]
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it. Your reports are in its [color=#ffd966]logs[/color] folder, copy them first if you want to keep them.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] (and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], if you use it) must be above it.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]HarmonyPatchScanner[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+
+[color=#a4c2f4]General Credits:[/color]
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/HarmonyPatchScanner]https://github.com/tadastalalas/HarmonyPatchScanner[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

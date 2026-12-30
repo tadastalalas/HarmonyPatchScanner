@@ -1,0 +1,65 @@
+HPS v1.5.7.0 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- The version number now follows the game version.
+- Added console commands that do the same as the three buttons:
+   hps.scan_all
+   hps.find_conflicts
+   hps.scan_module <module id>
+- Added the ModConfiguration.xml file in the mod folder, for the settings without Mod Configuration Menu. It is read before every scan.
+- Added translations of the settings and messages (12 languages). The reports stay in English.
+- Added a log file in the mod folder. It is off by default: "Logging for debugging" in "Technical settings".
+- Mod Configuration Menu is now optional.
+- The launcher now shows the name "Harmony Patch Scanner".
+
+HPS v2.0.0 :
+
+- Reports now show the exact order Harmony runs each patch, taken from Harmony itself.
+- Every bool prefix is marked as always true, always false, or decided at runtime.
+- You can see which prefixes and transpilers are skipped when a prefix returns false.
+- Patches that can change the result are listed and the final writer is named.
+- Patches that can change arguments are listed in the order they run.
+- Finalizers that can swallow or replace exceptions are flagged.
+- Before and after ordering hints now show whether Harmony actually applies them.
+- New optional deep transpiler analysis shows what each transpiler really changes.
+- Transpilers that change nothing or throw are reported as high risk.
+- Inner prefix and inner postfix patches from Harmony 2.4 are now included.
+- The module report explains problems found in your own patches in plain language.
+- The module report also lists your own methods that other mods patch.
+- Each report states whether it was taken in the main menu, campaign, or mission.
+- Scan from a campaign or mission to see patches that mods apply later.
+- Every report ends with a short glossary explaining how Harmony orders and skips patches.
+- Overloaded methods with the same name are no longer merged into one entry.
+- The lifecycle filter now hides only real SubModule hooks.
+- Two new options were added for prefix return analysis and deep transpiler analysis.
+- Fixed wrong execution order shown for postfixes and finalizers.
+- Fixed false warnings about missing before and after targets.
+- Reports are now saved in separate folders for main menu, campaign, and mission scans.
+- You can keep all three scans at the same time and compare them.
+- Requires Bannerlord.Harmony 2.4.2 or newer.
+
+HPS v1.2.1 :
+
+- Updated for game version 1.4.5.
+
+HPS v1.2.0 :
+
+- Added MCM option to scan an individual mod.
+
+HPS v1.1.0 :
+
+- Each patch now shows its exact Bannerlord launcher position
+- Conflict report now shows which mod runs first when two patches clash
+- Added "Exclude Community Libraries" filter (Harmony, ButterLib, UIExtenderEx, MCM)
+- Warns when a prefix can silently skip another mod's patch
+- Log files now start with your full mod load order list
+- Several crash and build errors in the scanner code
+- Indeterminate patch order is now clearly flagged instead of silently ignored
+
+HPS v1.0.2 :
+
+- Updated for game version 1.3.15. It is not a necessary update.
+
+HPS v1.0.0 :
+
+- Initial release.

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Harmony 補丁掃描器" />
+		<string id="HPS_D6bfB2c" text="操作" />
+		<string id="HPS_DMaEmF8" text="掃描 Harmony 補丁" />
+		<string id="HPS_HN9LpIA" text="立即掃描" />
+		<string id="HPS_Jb4x0Ux" text="按模組分組列出所有模組的全部 Harmony 補丁，以及每個補丁能做什麼。依執行時所在的位置儲存到 Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt，這樣每種遊戲狀態都可以保留一份掃描結果。" />
+		<string id="HPS_5XnFb25" text="尋找重複補丁" />
+		<string id="HPS_kqPUlNm" text="尋找衝突" />
+		<string id="HPS_RKjs1Tv" text="尋找被多個模組修補的方法，顯示準確的執行順序，並說明哪些補丁會互相干擾。儲存到 logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt。" />
+		<string id="HPS_sg1jRNN" text="分析" />
+		<string id="HPS_o6INzNF" text="分析 Prefix 回傳值" />
+		<string id="HPS_D45M95O" text="讀取每個 bool 類型 Prefix 的 IL，判斷它總是回傳 true、總是回傳 false，還是在執行時決定。只讀取，不執行任何程式碼。" />
+		<string id="HPS_RmMFAHm" text="深度 Transpiler 分析" />
+		<string id="HPS_XKUgZJJ" text="逐步重新套用每個方法的 Transpiler 鏈，查看每個 Transpiler 真正改變了什麼，並找出什麼都沒改變（找不到錨點）或擲出例外的 Transpiler。這會再次執行模組的 Transpiler 程式碼；編寫良好的 Transpiler 沒有副作用，編寫不佳的可能會寫日誌或行為異常。" />
+		<string id="HPS_ot6FYkS" text="篩選" />
+		<string id="HPS_azZjUPS" text="排除常見生命週期方法" />
+		<string id="HPS_iDZQkJh" text="隱藏 SubModule 生命週期方法（OnSubModuleLoad、OnGameStart、OnApplicationTick 等）上的補丁。各種函式庫會修補每個模組的 SubModule 類別中的這些方法，只會讓報告變得雜亂。" />
+		<string id="HPS_mvKsZbj" text="排除社群函式庫" />
+		<string id="HPS_JXJM8tu" text="隱藏來自 Harmony、BetterExceptionWindow、ButterLib、UIExtenderEx 和 Mod Configuration Menu v5 的補丁。如果某個方法也被你的模組修補，它們仍會出現在該方法的執行流程中，以保證顯示的順序真實。" />
+		<string id="HPS_9Nyjzj1" text="模組掃描" />
+		<string id="HPS_dQdls4U" text="選擇模組" />
+		<string id="HPS_vv3jimx" text="選擇一個已載入的模組，單獨掃描它的 Harmony 補丁。" />
+		<string id="HPS_O5NKyNf" text="-- 選擇一個模組 --" />
+		<string id="HPS_AyRKW9v" text="掃描所選模組" />
+		<string id="HPS_Ap5JOIq" text="掃描模組" />
+		<string id="HPS_jumGTOc" text="關於一個模組的全部資訊：它的補丁、與其他模組共同修補的方法（會標出它的補丁），以及它自身補丁中的問題。儲存到 logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt。" />
+		<string id="HPS_wVTyPrd" text="技術設定" />
+		<string id="HPS_JOLwtrt" text="除錯日誌" />
+		<string id="HPS_mrsnNWM" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
+		<string id="HPS_Tn0hqUH" text="掃描完成：{MODS} 個模組，{PATCHES} 個補丁，{SHARED} 個共用方法（{HIGH} 個高風險）。已儲存到 {PATH}" />
+		<string id="HPS_DTWUfGD" text="掃描失敗：{ERROR}" />
+		<string id="HPS_P9LGyAB" text="衝突掃描完成：{TOTAL} 個共用方法 — 高 {HIGH}，中 {MEDIUM}，低 {LOW}。已儲存到 {PATH}" />
+		<string id="HPS_jh0JsUN" text="衝突掃描失敗：{ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}：{PATCHES} 個補丁，{SHARED} 個共用方法（{HIGH} 個高風險），自身補丁問題 {FINDINGS} 個。已儲存到 {PATH}" />
+		<string id="HPS_f6xsqAh" text="模組掃描失敗：{ERROR}" />
+		<string id="HPS_SXX7I8J" text="請先從下拉清單中選擇一個模組。" />
+	</strings>
+</base>

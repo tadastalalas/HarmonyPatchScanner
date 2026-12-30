@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Русский" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Сканер патчей Harmony" />
+		<string id="HPS_D6bfB2c" text="Действия" />
+		<string id="HPS_DMaEmF8" text="Сканировать патчи Harmony" />
+		<string id="HPS_HN9LpIA" text="Сканировать" />
+		<string id="HPS_Jb4x0Ux" text="Выводит все патчи Harmony всех модов, сгруппированные по модам, и показывает, что может каждый патч. Сохраняется в Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt в зависимости от того, где запущено сканирование, поэтому для каждого состояния игры можно хранить свой отчёт." />
+		<string id="HPS_5XnFb25" text="Найти повторяющиеся патчи" />
+		<string id="HPS_kqPUlNm" text="Найти конфликты" />
+		<string id="HPS_RKjs1Tv" text="Находит методы, которые изменяет больше одного мода, показывает точный порядок выполнения и объясняет, что мешает друг другу. Сохраняется в logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt." />
+		<string id="HPS_sg1jRNN" text="Анализ" />
+		<string id="HPS_o6INzNF" text="Анализировать возвращаемые значения prefix" />
+		<string id="HPS_D45M95O" text="Читает IL каждого prefix с типом bool и определяет, всегда ли он возвращает true, всегда ли false или решает во время выполнения. Только чтение; ничего не выполняется." />
+		<string id="HPS_RmMFAHm" text="Глубокий анализ transpiler" />
+		<string id="HPS_XKUgZJJ" text="Шаг за шагом заново применяет цепочку transpiler каждого метода, чтобы показать, что каждый transpiler меняет на самом деле, и найти те, что ничего не меняют (не найдена опорная точка) или вызывают ошибку. При этом код transpiler из модов выполняется ещё раз; хорошо написанные не имеют побочных эффектов, плохо написанные могут писать в лог или работать неправильно." />
+		<string id="HPS_ot6FYkS" text="Фильтры" />
+		<string id="HPS_azZjUPS" text="Исключить обычные методы жизненного цикла" />
+		<string id="HPS_iDZQkJh" text="Скрывает патчи на методах жизненного цикла SubModule (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...). Библиотеки изменяют их в классе SubModule каждого мода, и это только засоряет отчёт." />
+		<string id="HPS_mvKsZbj" text="Исключить библиотеки сообщества" />
+		<string id="HPS_JXJM8tu" text="Скрывает патчи Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx и Mod Configuration Menu v5. Они всё равно показываются в ходе выполнения метода, если его изменяют и ваши моды, чтобы порядок оставался верным." />
+		<string id="HPS_9Nyjzj1" text="Сканер модуля" />
+		<string id="HPS_dQdls4U" text="Выбрать модуль" />
+		<string id="HPS_vv3jimx" text="Выберите загруженный модуль, чтобы просканировать только его патчи Harmony." />
+		<string id="HPS_O5NKyNf" text="-- Выберите модуль --" />
+		<string id="HPS_AyRKW9v" text="Сканировать выбранный модуль" />
+		<string id="HPS_Ap5JOIq" text="Сканировать модуль" />
+		<string id="HPS_jumGTOc" text="Всё об одном моде: его патчи, методы, общие с другими модами (его патчи отмечены), и проблемы в его собственных патчах. Сохраняется в logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt." />
+		<string id="HPS_wVTyPrd" text="Технические настройки" />
+		<string id="HPS_JOLwtrt" text="Логирование для отладки" />
+		<string id="HPS_mrsnNWM" text="Логирование для отладки (только на английском). [По умолчанию: отключено]" />
+		<string id="HPS_Tn0hqUH" text="Сканирование завершено. Модов: {MODS}, патчей: {PATCHES}, общих методов: {SHARED} (высокий риск: {HIGH}). Сохранено в {PATH}" />
+		<string id="HPS_DTWUfGD" text="Ошибка сканирования: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Поиск конфликтов завершён. Общих методов: {TOTAL} — высокий риск: {HIGH}, средний: {MEDIUM}, низкий: {LOW}. Сохранено в {PATH}" />
+		<string id="HPS_jh0JsUN" text="Ошибка поиска конфликтов: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE} — патчей: {PATCHES}, общих методов: {SHARED} (высокий риск: {HIGH}), замечаний к собственным патчам: {FINDINGS}. Сохранено в {PATH}" />
+		<string id="HPS_f6xsqAh" text="Ошибка сканирования модуля: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Сначала выберите модуль из списка." />
+	</strings>
+</base>

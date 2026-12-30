@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Harmony 패치 스캐너" />
+		<string id="HPS_D6bfB2c" text="작업" />
+		<string id="HPS_DMaEmF8" text="Harmony 패치 스캔" />
+		<string id="HPS_HN9LpIA" text="지금 스캔" />
+		<string id="HPS_Jb4x0Ux" text="모든 모드의 모든 Harmony 패치를 모드별로 묶어 각 패치가 할 수 있는 일과 함께 나열합니다. 실행한 위치에 따라 Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt 에 저장되므로 게임 상태마다 스캔 결과를 하나씩 보관할 수 있습니다." />
+		<string id="HPS_5XnFb25" text="중복 패치 찾기" />
+		<string id="HPS_kqPUlNm" text="충돌 찾기" />
+		<string id="HPS_RKjs1Tv" text="둘 이상의 모드가 패치한 메서드를 찾아 정확한 실행 순서를 보여 주고 무엇이 서로 간섭하는지 설명합니다. logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt 에 저장됩니다." />
+		<string id="HPS_sg1jRNN" text="분석" />
+		<string id="HPS_o6INzNF" text="Prefix 반환값 분석" />
+		<string id="HPS_D45M95O" text="모든 bool Prefix의 IL을 읽어 항상 true를 반환하는지, 항상 false를 반환하는지, 실행 중에 결정하는지 알아냅니다. 읽기만 하며 아무것도 실행하지 않습니다." />
+		<string id="HPS_RmMFAHm" text="Transpiler 심층 분석" />
+		<string id="HPS_XKUgZJJ" text="각 메서드의 Transpiler 체인을 한 단계씩 다시 적용하여 각 Transpiler가 실제로 무엇을 바꾸는지 확인하고, 아무것도 바꾸지 않거나(기준점 없음) 예외를 던지는 Transpiler를 찾아냅니다. 모드의 Transpiler 코드를 다시 실행합니다. 잘 작성된 Transpiler는 부작용이 없지만, 잘못 작성된 것은 로그를 남기거나 오작동할 수 있습니다." />
+		<string id="HPS_ot6FYkS" text="필터" />
+		<string id="HPS_azZjUPS" text="일반적인 수명 주기 메서드 제외" />
+		<string id="HPS_iDZQkJh" text="SubModule 수명 주기 메서드(OnSubModuleLoad, OnGameStart, OnApplicationTick 등)에 대한 패치를 숨깁니다. 라이브러리가 모든 모드의 SubModule 클래스에서 이 메서드들을 패치하므로 보고서만 복잡해집니다." />
+		<string id="HPS_mvKsZbj" text="커뮤니티 라이브러리 제외" />
+		<string id="HPS_JXJM8tu" text="Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx, Mod Configuration Menu v5의 패치를 숨깁니다. 사용 중인 모드도 같은 메서드를 패치하는 경우에는 표시되는 순서가 정확하도록 해당 메서드의 실행 흐름에 계속 나타납니다." />
+		<string id="HPS_9Nyjzj1" text="모듈 스캐너" />
+		<string id="HPS_dQdls4U" text="모듈 선택" />
+		<string id="HPS_vv3jimx" text="로드된 모드 모듈을 선택하여 해당 모듈의 Harmony 패치만 따로 스캔합니다." />
+		<string id="HPS_O5NKyNf" text="-- 모듈을 선택하세요 --" />
+		<string id="HPS_AyRKW9v" text="선택한 모듈 스캔" />
+		<string id="HPS_Ap5JOIq" text="모듈 스캔" />
+		<string id="HPS_jumGTOc" text="한 모드에 대한 모든 것: 모드의 패치, 다른 모드와 함께 패치하는 메서드(해당 모드의 패치가 표시됨), 모드 자체 패치의 문제. logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt 에 저장됩니다." />
+		<string id="HPS_wVTyPrd" text="기술 설정" />
+		<string id="HPS_JOLwtrt" text="디버깅을 위한 로깅" />
+		<string id="HPS_mrsnNWM" text="디버깅을 위한 로깅(영어 전용). [기본값: 비활성화]" />
+		<string id="HPS_Tn0hqUH" text="스캔 완료: 모드 {MODS}개, 패치 {PATCHES}개, 공유 메서드 {SHARED}개(고위험 {HIGH}개). 저장 위치: {PATH}" />
+		<string id="HPS_DTWUfGD" text="스캔 실패: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="충돌 스캔 완료: 공유 메서드 {TOTAL}개 — 높음 {HIGH}, 중간 {MEDIUM}, 낮음 {LOW}. 저장 위치: {PATH}" />
+		<string id="HPS_jh0JsUN" text="충돌 스캔 실패: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}: 패치 {PATCHES}개, 공유 메서드 {SHARED}개(고위험 {HIGH}개), 자체 패치 지적 {FINDINGS}건. 저장 위치: {PATH}" />
+		<string id="HPS_f6xsqAh" text="모듈 스캔 실패: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="먼저 드롭다운에서 모듈을 선택하세요." />
+	</strings>
+</base>

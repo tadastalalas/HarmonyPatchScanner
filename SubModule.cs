@@ -1,35 +1,30 @@
-﻿using HarmonyLib;
+using HarmonyPatchScanner.Core;
 using TaleWorlds.Core;
 using TaleWorlds.MountAndBlade;
 
-namespace HarmonyPatchScanner
+namespace HarmonyPatchScanner;
+
+public class SubModule : MBSubModuleBase
 {
-    public class SubModule : MBSubModuleBase
+    protected override void OnSubModuleLoad()
     {
-        protected override void OnSubModuleLoad()
-        {
-            base.OnSubModuleLoad();
-            var harmony = new Harmony("HarmonyPatchScannerPatch");
-            harmony.PatchAll();
-        }
+        base.OnSubModuleLoad();
+        McmBridge.Load();
+    }
 
-        protected override void OnBeforeInitialModuleScreenSetAsRoot()
-        {
-            base.OnBeforeInitialModuleScreenSetAsRoot();
+    protected override void OnBeforeInitialModuleScreenSetAsRoot()
+    {
+        base.OnBeforeInitialModuleScreenSetAsRoot();
 
-            // All SubModules have had OnSubModuleLoad() called by this point,
-            // meaning all harmony.PatchAll() calls are complete.
-            // Utilities.GetModulesNames() returns module IDs in launcher sort order —
-            // the same array the game passed to ModuleHelper.InitializeModules().
-            ModuleLoadOrderHelper.Build();
+        // Every mod has run its OnSubModuleLoad by now, so the list of loaded modules is complete.
+        ModSettings.Reload();
+        ModuleLoadOrderHelper.Build();
+        McmBridge.Current?.RefreshModuleDropdown(ModuleLoadOrderHelper.GetCustomModules());
+    }
 
-            // Populate the module dropdown now that the load order is known.
-            ScannerSettings.Instance?.RefreshModuleDropdown();
-        }
-
-        protected override void OnGameStart(Game game, IGameStarter gameStarter)
-        {
-            base.OnGameStart(game, gameStarter);
-        }
+    protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
+    {
+        base.OnGameStart(game, gameStarterObject);
+        ModSettings.Reload();
     }
 }

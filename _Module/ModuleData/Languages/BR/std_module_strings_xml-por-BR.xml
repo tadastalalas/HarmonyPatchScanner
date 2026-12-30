@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Scanner de Patches Harmony" />
+		<string id="HPS_D6bfB2c" text="Ações" />
+		<string id="HPS_DMaEmF8" text="Verificar patches Harmony" />
+		<string id="HPS_HN9LpIA" text="Verificar agora" />
+		<string id="HPS_Jb4x0Ux" text="Lista todos os patches Harmony de todos os mods, agrupados por mod, com o que cada patch pode fazer. Salvo em Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt, dependendo de onde você executa, para que você possa manter uma verificação por estado do jogo." />
+		<string id="HPS_5XnFb25" text="Encontrar patches duplicados" />
+		<string id="HPS_kqPUlNm" text="Encontrar conflitos" />
+		<string id="HPS_RKjs1Tv" text="Encontra métodos alterados por mais de um mod, mostra a ordem exata de execução e explica o que interfere. Salvo em logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt." />
+		<string id="HPS_sg1jRNN" text="Análise" />
+		<string id="HPS_o6INzNF" text="Analisar valores de retorno dos prefixes" />
+		<string id="HPS_D45M95O" text="Lê o IL de cada prefix bool para saber se ele sempre retorna true, sempre retorna false ou decide durante a execução. Somente leitura; nada é executado." />
+		<string id="HPS_RmMFAHm" text="Análise profunda de transpilers" />
+		<string id="HPS_XKUgZJJ" text="Reaplica passo a passo a cadeia de transpilers de cada método para ver o que cada transpiler realmente muda e encontrar os que não mudam nada (âncora ausente) ou geram erro. Isso executa novamente o código dos transpilers dos mods; os bem escritos não têm efeitos colaterais, os mal escritos podem gravar logs ou se comportar mal." />
+		<string id="HPS_ot6FYkS" text="Filtros" />
+		<string id="HPS_azZjUPS" text="Excluir métodos comuns de ciclo de vida" />
+		<string id="HPS_iDZQkJh" text="Oculta patches nos métodos de ciclo de vida do SubModule (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...). As bibliotecas alteram esses métodos na classe SubModule de cada mod, o que só polui o relatório." />
+		<string id="HPS_mvKsZbj" text="Excluir bibliotecas da comunidade" />
+		<string id="HPS_JXJM8tu" text="Oculta patches de Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx e Mod Configuration Menu v5. Eles ainda aparecem no fluxo de execução de um método quando seus mods também o alteram, para que a ordem mostrada continue correta." />
+		<string id="HPS_9Nyjzj1" text="Verificação de módulo" />
+		<string id="HPS_dQdls4U" text="Selecionar módulo" />
+		<string id="HPS_vv3jimx" text="Selecione um módulo carregado para verificar apenas os patches Harmony dele." />
+		<string id="HPS_O5NKyNf" text="-- Selecione um módulo --" />
+		<string id="HPS_AyRKW9v" text="Verificar módulo selecionado" />
+		<string id="HPS_Ap5JOIq" text="Verificar módulo" />
+		<string id="HPS_jumGTOc" text="Tudo sobre um mod: seus patches, os métodos que ele compartilha com outros mods (com os patches dele marcados) e problemas nos próprios patches. Salvo em logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt." />
+		<string id="HPS_wVTyPrd" text="Configurações técnicas" />
+		<string id="HPS_JOLwtrt" text="Registro para depuração" />
+		<string id="HPS_mrsnNWM" text="Registro para depuração (somente em inglês). [Padrão: desabilitado]" />
+		<string id="HPS_Tn0hqUH" text="Verificação concluída: {MODS} mods, {PATCHES} patches, {SHARED} métodos compartilhados ({HIGH} de alto risco). Salvo em {PATH}" />
+		<string id="HPS_DTWUfGD" text="A verificação falhou: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Verificação de conflitos concluída: {TOTAL} métodos compartilhados — {HIGH} de risco alto, {MEDIUM} médio, {LOW} baixo. Salvo em {PATH}" />
+		<string id="HPS_jh0JsUN" text="A verificação de conflitos falhou: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}: {PATCHES} patches, {SHARED} métodos compartilhados ({HIGH} de alto risco), {FINDINGS} problemas nos próprios patches. Salvo em {PATH}" />
+		<string id="HPS_f6xsqAh" text="A verificação do módulo falhou: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Primeiro selecione um módulo na lista." />
+	</strings>
+</base>

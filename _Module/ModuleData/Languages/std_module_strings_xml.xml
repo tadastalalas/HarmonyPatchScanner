@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Harmony Patch Scanner" />
+		<string id="HPS_D6bfB2c" text="Actions" />
+		<string id="HPS_DMaEmF8" text="Scan Harmony Patches" />
+		<string id="HPS_HN9LpIA" text="Scan Now" />
+		<string id="HPS_Jb4x0Ux" text="List every Harmony patch of every mod, grouped by mod, with what each patch can do. Saved to Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt depending on where you run it, so you can keep one scan per game state." />
+		<string id="HPS_5XnFb25" text="Find Duplicate Patches" />
+		<string id="HPS_kqPUlNm" text="Find Conflicts" />
+		<string id="HPS_RKjs1Tv" text="Find methods patched by more than one mod, show the exact execution order and explain what interferes. Saved to logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt." />
+		<string id="HPS_sg1jRNN" text="Analysis" />
+		<string id="HPS_o6INzNF" text="Analyze Prefix Return Values" />
+		<string id="HPS_D45M95O" text="Read the IL of every bool prefix to tell whether it always returns true, always returns false, or decides at runtime. Read-only; nothing is executed." />
+		<string id="HPS_RmMFAHm" text="Deep Transpiler Analysis" />
+		<string id="HPS_XKUgZJJ" text="Re-apply each method's transpiler chain step by step to see what every transpiler really changes and to catch transpilers that change nothing (missing anchor) or throw. This executes mod transpiler code again; well-written transpilers are side-effect free, badly written ones may log or misbehave." />
+		<string id="HPS_ot6FYkS" text="Filters" />
+		<string id="HPS_azZjUPS" text="Exclude Common Lifecycle Methods" />
+		<string id="HPS_iDZQkJh" text="Hide patches on SubModule lifecycle hooks (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...). Libraries patch these on every mod's SubModule class, which only adds noise." />
+		<string id="HPS_mvKsZbj" text="Exclude Community Libraries" />
+		<string id="HPS_JXJM8tu" text="Hide patches from Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx and Mod Configuration Menu v5. They still appear inside a method's execution flow when that method is also patched by your mods, so the order shown stays truthful." />
+		<string id="HPS_9Nyjzj1" text="Module Scanner" />
+		<string id="HPS_dQdls4U" text="Select Module" />
+		<string id="HPS_vv3jimx" text="Select a loaded mod module to scan its Harmony patches in isolation." />
+		<string id="HPS_O5NKyNf" text="-- Select a module --" />
+		<string id="HPS_AyRKW9v" text="Scan Selected Module" />
+		<string id="HPS_Ap5JOIq" text="Scan Module" />
+		<string id="HPS_jumGTOc" text="Everything about one mod: its patches, the methods it shares with other mods (with your patches marked), and problems in its own patches. Saved to logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt." />
+		<string id="HPS_wVTyPrd" text="Technical settings" />
+		<string id="HPS_JOLwtrt" text="Logging for debugging" />
+		<string id="HPS_mrsnNWM" text="Logging for debugging (English only). [Default: disabled]" />
+		<string id="HPS_Tn0hqUH" text="Scan complete: {MODS} mods, {PATCHES} patches, {SHARED} shared methods ({HIGH} high risk). Saved to {PATH}" />
+		<string id="HPS_DTWUfGD" text="Scan failed: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Conflict scan complete: {TOTAL} shared methods — {HIGH} high, {MEDIUM} medium, {LOW} low. Saved to {PATH}" />
+		<string id="HPS_jh0JsUN" text="Conflict scan failed: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}: {PATCHES} patches, {SHARED} shared methods ({HIGH} high risk), {FINDINGS} own-patch findings. Saved to {PATH}" />
+		<string id="HPS_f6xsqAh" text="Module scan failed: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Please select a module from the dropdown first." />
+	</strings>
+</base>

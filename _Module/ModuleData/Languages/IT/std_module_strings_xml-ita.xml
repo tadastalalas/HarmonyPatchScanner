@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Italiano" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Scanner di patch Harmony" />
+		<string id="HPS_D6bfB2c" text="Azioni" />
+		<string id="HPS_DMaEmF8" text="Scansiona le patch Harmony" />
+		<string id="HPS_HN9LpIA" text="Scansiona ora" />
+		<string id="HPS_Jb4x0Ux" text="Elenca ogni patch Harmony di ogni mod, raggruppate per mod, con ciò che ciascuna può fare. Salvato in Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt a seconda di dove lo avvii, così puoi conservare una scansione per ogni stato del gioco." />
+		<string id="HPS_5XnFb25" text="Trova patch duplicate" />
+		<string id="HPS_kqPUlNm" text="Trova conflitti" />
+		<string id="HPS_RKjs1Tv" text="Trova i metodi modificati da più di una mod, mostra l'ordine di esecuzione esatto e spiega che cosa interferisce. Salvato in logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt." />
+		<string id="HPS_sg1jRNN" text="Analisi" />
+		<string id="HPS_o6INzNF" text="Analizza i valori restituiti dai prefix" />
+		<string id="HPS_D45M95O" text="Legge l'IL di ogni prefix bool per capire se restituisce sempre true, sempre false o decide durante l'esecuzione. Sola lettura; non viene eseguito nulla." />
+		<string id="HPS_RmMFAHm" text="Analisi approfondita dei transpiler" />
+		<string id="HPS_XKUgZJJ" text="Riapplica passo dopo passo la catena di transpiler di ogni metodo per vedere che cosa cambia davvero ciascun transpiler e per trovare quelli che non cambiano nulla (ancora mancante) o generano un errore. Questo esegue di nuovo il codice dei transpiler delle mod; quelli scritti bene non hanno effetti collaterali, quelli scritti male potrebbero scrivere log o comportarsi in modo anomalo." />
+		<string id="HPS_ot6FYkS" text="Filtri" />
+		<string id="HPS_azZjUPS" text="Escludi i metodi comuni del ciclo di vita" />
+		<string id="HPS_iDZQkJh" text="Nasconde le patch sui metodi del ciclo di vita di SubModule (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...). Le librerie li modificano nella classe SubModule di ogni mod, il che aggiunge solo confusione." />
+		<string id="HPS_mvKsZbj" text="Escludi le librerie della community" />
+		<string id="HPS_JXJM8tu" text="Nasconde le patch di Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx e Mod Configuration Menu v5. Compaiono comunque nel flusso di esecuzione di un metodo quando anche le tue mod lo modificano, così l'ordine mostrato resta corretto." />
+		<string id="HPS_9Nyjzj1" text="Scansione modulo" />
+		<string id="HPS_dQdls4U" text="Seleziona modulo" />
+		<string id="HPS_vv3jimx" text="Seleziona il modulo di una mod caricata per scansionare solo le sue patch Harmony." />
+		<string id="HPS_O5NKyNf" text="-- Seleziona un modulo --" />
+		<string id="HPS_AyRKW9v" text="Scansiona il modulo selezionato" />
+		<string id="HPS_Ap5JOIq" text="Scansiona modulo" />
+		<string id="HPS_jumGTOc" text="Tutto su una mod: le sue patch, i metodi che condivide con altre mod (con le sue patch evidenziate) e i problemi nelle sue stesse patch. Salvato in logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt." />
+		<string id="HPS_wVTyPrd" text="Impostazioni tecniche" />
+		<string id="HPS_JOLwtrt" text="Registrazione per il debug" />
+		<string id="HPS_mrsnNWM" text="Registrazione per il debug (solo in inglese). [Predefinito: disabilitato]" />
+		<string id="HPS_Tn0hqUH" text="Scansione completata: {MODS} mod, {PATCHES} patch, {SHARED} metodi condivisi ({HIGH} ad alto rischio). Salvato in {PATH}" />
+		<string id="HPS_DTWUfGD" text="Scansione non riuscita: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Scansione dei conflitti completata: {TOTAL} metodi condivisi — rischio alto: {HIGH}, medio: {MEDIUM}, basso: {LOW}. Salvato in {PATH}" />
+		<string id="HPS_jh0JsUN" text="Scansione dei conflitti non riuscita: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}: {PATCHES} patch, {SHARED} metodi condivisi ({HIGH} ad alto rischio), {FINDINGS} segnalazioni sulle proprie patch. Salvato in {PATH}" />
+		<string id="HPS_f6xsqAh" text="Scansione del modulo non riuscita: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Seleziona prima un modulo dall'elenco." />
+	</strings>
+</base>

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Harmonyパッチスキャナー" />
+		<string id="HPS_D6bfB2c" text="操作" />
+		<string id="HPS_DMaEmF8" text="Harmonyパッチをスキャン" />
+		<string id="HPS_HN9LpIA" text="今すぐスキャン" />
+		<string id="HPS_Jb4x0Ux" text="すべてのMODのHarmonyパッチをMODごとにまとめ、各パッチができることとともに一覧にします。実行した場所に応じて Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt に保存されるため、ゲームの状態ごとにスキャン結果を残せます。" />
+		<string id="HPS_5XnFb25" text="重複パッチを検索" />
+		<string id="HPS_kqPUlNm" text="競合を検索" />
+		<string id="HPS_RKjs1Tv" text="複数のMODがパッチを当てているメソッドを探し、正確な実行順を示して、何が干渉しているかを説明します。logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt に保存されます。" />
+		<string id="HPS_sg1jRNN" text="分析" />
+		<string id="HPS_o6INzNF" text="Prefixの戻り値を分析" />
+		<string id="HPS_D45M95O" text="bool型の各PrefixのILを読み取り、常にtrueを返すか、常にfalseを返すか、実行時に決まるかを判定します。読み取りのみで、何も実行しません。" />
+		<string id="HPS_RmMFAHm" text="Transpilerの詳細分析" />
+		<string id="HPS_XKUgZJJ" text="各メソッドのTranspilerチェーンを1段階ずつ再適用し、各Transpilerが実際に何を変更しているかを確認します。何も変更しないもの（目印が見つからない）や例外を出すものも検出します。MODのTranspilerコードをもう一度実行します。正しく書かれたTranspilerに副作用はありませんが、そうでないものはログを書いたり、誤動作したりすることがあります。" />
+		<string id="HPS_ot6FYkS" text="フィルター" />
+		<string id="HPS_azZjUPS" text="一般的なライフサイクルメソッドを除外" />
+		<string id="HPS_iDZQkJh" text="SubModuleのライフサイクルメソッド（OnSubModuleLoad、OnGameStart、OnApplicationTickなど）へのパッチを隠します。ライブラリがすべてのMODのSubModuleクラスでこれらにパッチを当てるため、レポートが見づらくなるだけです。" />
+		<string id="HPS_mvKsZbj" text="コミュニティライブラリを除外" />
+		<string id="HPS_JXJM8tu" text="Harmony、BetterExceptionWindow、ButterLib、UIExtenderEx、Mod Configuration Menu v5のパッチを隠します。導入したMODも同じメソッドにパッチを当てている場合は、表示される順序が正しいままになるよう、そのメソッドの実行の流れには表示されます。" />
+		<string id="HPS_9Nyjzj1" text="モジュールスキャナー" />
+		<string id="HPS_dQdls4U" text="モジュールを選択" />
+		<string id="HPS_vv3jimx" text="読み込まれているMODを選び、そのHarmonyパッチだけをスキャンします。" />
+		<string id="HPS_O5NKyNf" text="-- モジュールを選択 --" />
+		<string id="HPS_AyRKW9v" text="選択したモジュールをスキャン" />
+		<string id="HPS_Ap5JOIq" text="モジュールをスキャン" />
+		<string id="HPS_jumGTOc" text="1つのMODに関するすべて：そのパッチ、ほかのMODと共有しているメソッド（そのMODのパッチには印が付きます）、そのMOD自身のパッチの問題。logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt に保存されます。" />
+		<string id="HPS_wVTyPrd" text="技術設定" />
+		<string id="HPS_JOLwtrt" text="デバッグ用ログ" />
+		<string id="HPS_mrsnNWM" text="デバッグ用ログ（英語のみ）。[デフォルト: 無効]" />
+		<string id="HPS_Tn0hqUH" text="スキャン完了：MOD {MODS}個、パッチ {PATCHES}個、共有メソッド {SHARED}個（高リスク {HIGH}個）。保存先：{PATH}" />
+		<string id="HPS_DTWUfGD" text="スキャンに失敗しました：{ERROR}" />
+		<string id="HPS_P9LGyAB" text="競合スキャン完了：共有メソッド {TOTAL}個 — 高 {HIGH}、中 {MEDIUM}、低 {LOW}。保存先：{PATH}" />
+		<string id="HPS_jh0JsUN" text="競合スキャンに失敗しました：{ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE}：パッチ {PATCHES}個、共有メソッド {SHARED}個（高リスク {HIGH}個）、自身のパッチの指摘 {FINDINGS}件。保存先：{PATH}" />
+		<string id="HPS_f6xsqAh" text="モジュールのスキャンに失敗しました：{ERROR}" />
+		<string id="HPS_SXX7I8J" text="先にドロップダウンからモジュールを選択してください。" />
+	</strings>
+</base>

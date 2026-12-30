@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Polski" />
+	</tags>
+	<strings>
+		<string id="HPS_5GjcSW3" text="Skaner łatek Harmony" />
+		<string id="HPS_D6bfB2c" text="Akcje" />
+		<string id="HPS_DMaEmF8" text="Skanuj łatki Harmony" />
+		<string id="HPS_HN9LpIA" text="Skanuj teraz" />
+		<string id="HPS_Jb4x0Ux" text="Wypisuje wszystkie łatki Harmony ze wszystkich modów, pogrupowane według modów, wraz z tym, co każda łatka może zrobić. Zapis w Modules/HarmonyPatchScanner/logs/&lt;mainmenu|campaign|mission&gt;/AllHarmonyPatches.txt, zależnie od miejsca uruchomienia, dzięki czemu możesz zachować osobny skan dla każdego stanu gry." />
+		<string id="HPS_5XnFb25" text="Znajdź zduplikowane łatki" />
+		<string id="HPS_kqPUlNm" text="Znajdź konflikty" />
+		<string id="HPS_RKjs1Tv" text="Znajduje metody zmieniane przez więcej niż jeden mod, pokazuje dokładną kolejność wykonania i wyjaśnia, co się ze sobą kłóci. Zapis w logs/&lt;mainmenu|campaign|mission&gt;/DuplicateHarmonyPatches.txt." />
+		<string id="HPS_sg1jRNN" text="Analiza" />
+		<string id="HPS_o6INzNF" text="Analizuj wartości zwracane przez prefixy" />
+		<string id="HPS_D45M95O" text="Odczytuje kod IL każdego prefixu typu bool, aby stwierdzić, czy zawsze zwraca true, zawsze zwraca false, czy decyduje w trakcie działania. Tylko odczyt; nic nie jest uruchamiane." />
+		<string id="HPS_RmMFAHm" text="Dogłębna analiza transpilerów" />
+		<string id="HPS_XKUgZJJ" text="Ponownie stosuje krok po kroku łańcuch transpilerów każdej metody, aby pokazać, co każdy transpiler naprawdę zmienia, i wykryć te, które niczego nie zmieniają (brak punktu zaczepienia) lub zgłaszają błąd. Kod transpilerów z modów jest przy tym uruchamiany ponownie; dobrze napisane nie mają skutków ubocznych, źle napisane mogą zapisywać logi lub działać nieprawidłowo." />
+		<string id="HPS_ot6FYkS" text="Filtry" />
+		<string id="HPS_azZjUPS" text="Pomiń typowe metody cyklu życia" />
+		<string id="HPS_iDZQkJh" text="Ukrywa łatki na metodach cyklu życia SubModule (OnSubModuleLoad, OnGameStart, OnApplicationTick, ...). Biblioteki zmieniają je w klasie SubModule każdego moda, co tylko zaśmieca raport." />
+		<string id="HPS_mvKsZbj" text="Pomiń biblioteki społeczności" />
+		<string id="HPS_JXJM8tu" text="Ukrywa łatki z Harmony, BetterExceptionWindow, ButterLib, UIExtenderEx i Mod Configuration Menu v5. Nadal pojawiają się w przebiegu wykonania metody, jeśli zmieniają ją także twoje mody, dzięki czemu pokazana kolejność jest prawdziwa." />
+		<string id="HPS_9Nyjzj1" text="Skaner modułu" />
+		<string id="HPS_dQdls4U" text="Wybierz moduł" />
+		<string id="HPS_vv3jimx" text="Wybierz wczytany moduł, aby przeskanować tylko jego łatki Harmony." />
+		<string id="HPS_O5NKyNf" text="-- Wybierz moduł --" />
+		<string id="HPS_AyRKW9v" text="Skanuj wybrany moduł" />
+		<string id="HPS_Ap5JOIq" text="Skanuj moduł" />
+		<string id="HPS_jumGTOc" text="Wszystko o jednym modzie: jego łatki, metody, które dzieli z innymi modami (z oznaczonymi jego łatkami), oraz problemy w jego własnych łatkach. Zapis w logs/&lt;mainmenu|campaign|mission&gt;/ModuleScan_&lt;name&gt;.txt." />
+		<string id="HPS_wVTyPrd" text="Ustawienia techniczne" />
+		<string id="HPS_JOLwtrt" text="Rejestrowanie do debugowania" />
+		<string id="HPS_mrsnNWM" text="Rejestrowanie do debugowania (tylko w języku angielskim). [Domyślnie: wyłączone]" />
+		<string id="HPS_Tn0hqUH" text="Skanowanie zakończone. Mody: {MODS}, łatki: {PATCHES}, wspólne metody: {SHARED} (wysokie ryzyko: {HIGH}). Zapisano w {PATH}" />
+		<string id="HPS_DTWUfGD" text="Skanowanie nie powiodło się: {ERROR}" />
+		<string id="HPS_P9LGyAB" text="Skanowanie konfliktów zakończone. Wspólne metody: {TOTAL} — ryzyko wysokie: {HIGH}, średnie: {MEDIUM}, niskie: {LOW}. Zapisano w {PATH}" />
+		<string id="HPS_jh0JsUN" text="Skanowanie konfliktów nie powiodło się: {ERROR}" />
+		<string id="HPS_CAEvAjf" text="{MODULE} — łatki: {PATCHES}, wspólne metody: {SHARED} (wysokie ryzyko: {HIGH}), uwagi do własnych łatek: {FINDINGS}. Zapisano w {PATH}" />
+		<string id="HPS_f6xsqAh" text="Skanowanie modułu nie powiodło się: {ERROR}" />
+		<string id="HPS_SXX7I8J" text="Najpierw wybierz moduł z listy." />
+	</strings>
+</base>
