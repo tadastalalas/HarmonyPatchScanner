@@ -7,11 +7,14 @@ namespace HarmonyPatchScanner.Analysis;
 
 /// <summary>
 /// Resolves patch parameters the way MethodPatcherTools.OriginalParameters does:
-/// parameter-level [HarmonyArgument] wins, then method/type-level [HarmonyArgument(original, newName)],
+/// parameter-level [HarmonyArgument] wins (with ArgumentMode.Original as the exact name of an original argument), then method/type-level [HarmonyArgument(original, newName)],
 /// then the plain parameter name.
 /// </summary>
 internal static class InjectionResolver
 {
+    // The mode itself is internal in Harmony. With ArgumentMode.Original it puts this marker into OriginalName and the wanted name into NewName.
+    private static readonly string ExactNameMarker = new HarmonyArgument(string.Empty, ArgumentMode.Original).OriginalName;
+
     internal static List<InjectedParam> Resolve(MethodInfo method)
     {
         List<HarmonyArgument> baseArgs = method.GetCustomAttributes(false).OfType<HarmonyArgument>().ToList();
@@ -23,6 +26,12 @@ internal static class InjectionResolver
         {
             string name = p.Name ?? string.Empty;
             HarmonyArgument? own = p.GetCustomAttributes(false).OfType<HarmonyArgument>().FirstOrDefault();
+
+            if (own != null && own.OriginalName == ExactNameMarker)
+            {
+                result.Add(new InjectedParam(p, own.NewName, InjectionType.Unknown, isExactName: true));
+                continue;
+            }
 
             string realName = own != null
                 ? own.OriginalName ?? name

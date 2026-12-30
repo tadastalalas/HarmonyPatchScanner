@@ -94,7 +94,7 @@ internal static class CapabilityAnalyzer
         return caps;
     }
 
-    // Mirrors MethodCreatorTools.AffectsOriginal (Harmony 2.4.2) minus the bool-return shortcut handled by the caller.
+    // Mirrors MethodCreatorTools.AffectsOriginal (Harmony 2.4.3) minus the bool-return shortcut handled by the caller.
     // Returns the first reason found (Harmony's Any() stops at the first as well), or null.
     private static string? AffectsReason(List<InjectedParam> injected)
     {

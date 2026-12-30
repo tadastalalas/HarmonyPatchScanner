@@ -1,11 +1,11 @@
 namespace HarmonyPatchScanner.Reporting;
 
-/// <summary>Reference text appended to every report. Statements follow Harmony 2.4.2's MethodCreator and PatchSorter.</summary>
+/// <summary>Reference text appended to every report. Statements follow Harmony 2.4.3's MethodCreator and PatchSorter.</summary>
 internal static class Glossary
 {
     internal static void Write(ReportWriter w)
     {
-        w.Section("How to read this report (Harmony 2.4.2)");
+        w.Section("How to read this report (Harmony 2.4.3)");
 
         Para(w, "Order within one kind.",
             "Harmony sorts prefixes, postfixes, transpilers and finalizers separately, each the same way: higher priority first, " +

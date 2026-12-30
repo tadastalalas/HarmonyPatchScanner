@@ -10,6 +10,9 @@ HPS v1.5.7.0 :
 - Added translations of the settings and messages (12 languages). The reports stay in English.
 - Added a log file in the mod folder. It is off by default: "Logging for debugging" in "Technical settings".
 - Mod Configuration Menu is now optional.
+- Harmony 2.4.3 or newer is now required.
+- Reports now understand the new way to name arguments in Harmony 2.4.3.
+- "Exclude Common Lifecycle Methods" now hides all lifecycle methods of the game. Eight were missing.
 - The launcher now shows the name "Harmony Patch Scanner".
 
 HPS v2.0.0 :

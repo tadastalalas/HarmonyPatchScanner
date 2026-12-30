@@ -8,7 +8,7 @@ namespace HarmonyPatchScanner.Analysis;
 
 /// <summary>
 /// Turns the ordered, analyzed patches of one target into plain-language findings.
-/// Every rule is grounded in Harmony 2.4.2's MethodCreator/PatchSorter behaviour; see Glossary.
+/// Every rule is grounded in Harmony 2.4.3's MethodCreator/PatchSorter behaviour; see Glossary.
 /// </summary>
 internal static class ConflictRules
 {

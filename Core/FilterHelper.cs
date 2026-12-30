@@ -9,15 +9,21 @@ internal static class FilterHelper
 {
     // Lifecycle virtuals on MBSubModuleBase/Module that libraries patch on every mod's SubModule class.
     // Both spellings of the mission hooks are kept because the game renamed them.
-    // TODO-HPS: some hooks of 1.5.7 are not in the list (see DevChangelog.md).
     private static readonly HashSet<string> LifecycleMethodNames = new(StringComparer.Ordinal)
     {
         "OnSubModuleLoad",
         "OnSubModuleUnloaded",
+        "OnSubModuleActivated",
+        "OnSubModuleDeactivated",
+        "OnNewModuleLoad",
+        "RegisterSubModuleTypes",
         "RegisterSubModuleObjects",
         "AfterRegisterSubModuleObjects",
+        "InitializeSubModuleGameObjects",
+        "OnBeforeGameStart",
         "OnGameStart",
         "OnGameLoaded",
+        "OnAfterGameLoaded",
         "OnGameEnd",
         "OnGameInitializationFinished",
         "OnAfterGameInitializationFinished",
@@ -31,6 +37,7 @@ internal static class FilterHelper
         "OnMissionBehaviourInitialize",
         "OnMissionBehaviorInitialize",
         "OnApplicationTick",
+        "OnNetworkTick",
         "OnBeforeInitialModuleScreenSetAsRoot",
         "AfterAsyncTickTick",
         "OnMultiplayerGameStart",

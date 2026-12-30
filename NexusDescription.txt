@@ -41,6 +41,9 @@
 [color=#ffd966]   The settings and messages are translated into 12 languages. The reports stay in English.[/color]
 [color=#93c47d]   New log file for problems of the scanner itself, off by default.[/color]
 [color=#ffd966]   The launcher now shows the name "Harmony Patch Scanner".[/color]
+[color=#93c47d]   "Exclude Common Lifecycle Methods" now hides all lifecycle methods of the game. Eight were missing.[/color]
+[color=#ffd966]   Reports understand the new way to name arguments in Harmony 2.4.3.[/color]
+[color=#e06666]   Harmony 2.4.3 or newer is now required.[/color]
 [color=#93c47d]   The version number now follows the game version.[/color]
 
 [color=#ffff00][size=4]How to use it[/size][/color]
@@ -133,7 +136,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#93c47d]   No Harmony patches[/color] of its own. It uses Harmony only to read the patches of the other mods.
 
 [color=#ffff00][size=4]Requirements[/size][/color]
-[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] 2.4.2 or newer
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] 2.4.3 or newer
 [color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for the scan buttons and for changing the settings in game.
 
 [color=#ffff00][size=4]Installation[/size][/color]

@@ -6,7 +6,7 @@ It only reads and changes nothing in the game. It saves nothing, so it can be ad
 
 - **Download:** [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/9179)
 - **Game version:** 1.5.7
-- **Required:** [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006) 2.4.2 or newer
+- **Required:** [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006) 2.4.3 or newer
 - **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for the scan buttons and the settings in game. Without it, use the console commands `hps.scan_all`, `hps.find_conflicts` and `hps.scan_module <module id>`
 
 ## Features
