@@ -9,9 +9,6 @@ on:
 jobs:
   release:
     uses: tadastalalas/BannerlordModRelease/.github/workflows/release.yml@main
-    with:
-      archive-old: false            # only for the first latest-only release, then delete the whole "with:" block
-      allow-lower-version: true     # 2.0.0 -> 1.5.7.0: the number follows the game version now
     permissions:
       contents: write
     secrets:
